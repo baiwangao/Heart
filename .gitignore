@@ -1,0 +1,9 @@
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcworkspace
+AppSecrets.plist
+Secrets.xcconfig
+
+
+
